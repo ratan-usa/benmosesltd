@@ -323,7 +323,7 @@ const Navbar = () => {
                     <div className="flex items-center justify-between gap-4 -pb-4">
                         {/* Sticky Logo */}
                         <Link href={'/'} className="shrink-0">
-                            <Image src={'/MEGA INDUSTRIES2.png'} alt='Mega Industries' height={70} width={130} className=" object-contain py-2 h-16 w-auto" />
+                            <Image src={'/logo.png'} alt='benmosesltd' height={70} width={130} className=" object-contain py-2 h-16 w-auto" />
                         </Link>
 
                         <SearchBar />
