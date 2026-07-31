@@ -16,9 +16,13 @@ const geistMono = Geist_Mono({
 
 // ✅ 1. Add Metadata (Title & Description)
 export const metadata: Metadata = {
-  title: "Mega Foundry | B2B Manufacturing Portal",
+  title: "benmosesltd | B2B Manufacturing Portal",
   description: "The complete platform for foundries, forgers, and fabricators.",
+  icons:{
+    icon:'/favicon.png',
+  }
 };
+
 
 export default function RootLayout({
   children,
@@ -28,10 +32,8 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
-         {/* Optional: Add custom favicon links here if needed */}
-         <link rel="icon" type="image/png" href="/apple-touch-icon.png" />
       </head>
-      <body className={`${geistSans.variable} ${geistMono.variable} antialiased bg-slate-50 text-slate-900`}>
+      <body className={`${geistSans.variable} ${geistMono.variable} antialiased bg-white text-black`}>
         
         {/* Render the Page Content */}
         <FixedQuoteBtn />

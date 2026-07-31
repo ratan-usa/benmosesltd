@@ -18,8 +18,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Mega Foundries",
-  description: "Mega Foundries Product Landing Page",
+  title: "benmosesltd",
+  description: "benmosesltd Product Landing Page",
 };
 
 export default function RootLayout({

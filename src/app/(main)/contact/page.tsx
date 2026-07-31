@@ -31,34 +31,34 @@ const OfficeCard = ({
     <div className="bg-white rounded-2xl shadow-[0_4px_20px_rgba(0,0,0,0.05)] p-6 md:p-8 flex flex-col items-center text-center border-t-4 border-transparent hover:border-[#cc2221] transition-all duration-300 relative mt-8">
       {/* Circular Flag Container overlapping top border */}
       <div className="absolute -top-8 p-1 bg-white rounded-full shadow-sm">
-        <div className="w-14 h-14 rounded-full overflow-hidden border-2 border-gray-100 relative">
+        <div className="w-14 h-14 rounded-full overflow-hidden border-2 border-[#cc2221] relative">
           {/* Replace src with actual flag image assets */}
           <Image width={1200} height={600} src={flagSrc} alt={`${title} flag`} className="w-full h-full object-cover" />
         </div>
       </div>
 
-      <h3 className="text-2xl font-semibold text-gray-800 mt-8 mb-4">{title}</h3>
-      <p className="text-gray-500 text-sm mb-8 leading-relaxed max-w-sm mx-auto">
+      <h3 className="text-2xl font-semibold text-black mt-8 mb-4">{title}</h3>
+      <p className="text-[#CC0000] text-sm mb-8 leading-relaxed max-w-sm mx-auto">
         {description}
       </p>
 
-      <div className="w-full space-y-4 text-left mb-8 text-gray-600 text-sm">
+      <div className="w-full space-y-4 text-left mb-8 text-[#CC0000] text-sm">
         <div className="flex items-start gap-3">
-          <MapPin className="w-5 h-5 text-gray-400 mt-0.5 shrink-0" />
+          <MapPin className="w-5 h-5 text-white mt-0.5 shrink-0" />
           <span>{address}</span>
         </div>
         <div className="flex items-center gap-3">
-          <Phone className="w-5 h-5 text-gray-400 shrink-0" />
+          <Phone className="w-5 h-5 text-white shrink-0" />
           <span>{phone}</span>
         </div>
         <div className="flex items-center gap-3">
-          <Mail className="w-5 h-5 text-gray-400 shrink-0" />
+          <Mail className="w-5 h-5 text-white shrink-0" />
           <span>{email}</span>
         </div>
       </div>
 
       {/* Google Maps Embed */}
-      <div className="w-full h-48 bg-gray-200 rounded-lg overflow-hidden">
+      <div className="w-full h-48 bg-[#cc2221] rounded-lg overflow-hidden">
         <iframe
           src={mapSrc}
           width="100%"
@@ -78,40 +78,24 @@ const OfficeCard = ({
 // Main Contact Us Page Component
 const ContactUs = () => {
   // Data for the offices
-  // Data for the Canada office
-  const canadaData = {
-    title: "Canada Office",
-    flagSrc: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Flag_of_Canada_%28Pantone%29.svg/320px-Flag_of_Canada_%28Pantone%29.svg.png",
-    description: "We are dedicated to providing excellent service. Contact us anytime; we look forward to assisting you",
-    address: "ONE YOUNGE STREET TORONTO, ONTARIO M5E 1R4 CANADA",
-    phone: "+1 (438) 805-9990",
-    email: "info@megafoundries.com",
-    // Google Map Embed for Toronto
-    mapSrc: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d184551.8097336271!2d-79.54286569827758!3d43.71840371276628!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89d4cb90d7c63ba5%3A0x323555502ab4c477!2sToronto%2C%20ON%2C%20Canada!5e0!3m2!1sen!2sus!4v1652901234567!5m2!1sen!2sus"
+  const hqData = {
+    title: "Headquarters",
+    flagSrc: "https://upload.wikimedia.org/wikipedia/en/thumb/a/a4/Flag_of_the_United_States.svg/320px-Flag_of_the_United_States.svg.png",
+    description: "BENJAMIN MOSES INDUSTRIES LTD.",
+    address: "49 ledgewood road, MANCHESTER, NH 03104",
+    phone: "",
+    email: "hq@benmoseslimited.com",
+    mapSrc: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2899.412497677467!2d-71.4589945!3d43.0118535!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89e24f46a784d12b%3A0xc6c4f03b878bd6f8!2s49%20Ledgewood%20Rd%2C%20Manchester%2C%20NH%2003104%2C%20USA!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus"
   };
 
-  // Data for the USA office (New York)
-  const usaDataNY = {
-    title: "USA Office (NY)",
+  const registeredData = {
+    title: "Registered Address",
     flagSrc: "https://upload.wikimedia.org/wikipedia/en/thumb/a/a4/Flag_of_the_United_States.svg/320px-Flag_of_the_United_States.svg.png",
-    description: "We are dedicated to providing excellent service. Contact us anytime; we look forward to assisting you",
-    address: "105 MAXES ROAD Melville, NY 11737 USA",
-    phone: "+1 (512) 782-8880",
-    email: "info@megafoundries.com",
-    // Google Map Embed for New York
-    mapSrc: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d193595.15830894612!2d-74.11976389064203!3d40.69766374869555!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY%2C%20USA!5e0!3m2!1sen!2sus!4v1652901987654!5m2!1sen!2sus"
-  };
-
-  // Data for the USA office (Florida)
-  const usaDataFL = {
-    title: "USA Office (FL)",
-    flagSrc: "https://upload.wikimedia.org/wikipedia/en/thumb/a/a4/Flag_of_the_United_States.svg/320px-Flag_of_the_United_States.svg.png",
-    description: "We are dedicated to providing excellent service. Contact us anytime; we look forward to assisting you",
-    address: "850 NW FEDERAL HWY STUART, FL 34994 USA",
-    phone: "(772) 297-0700",
-    email: "info@megafoundries.com",
-    // Reusing the map embed, or could just omit or keep NY one as placeholder
-    mapSrc: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3540.3546747513476!2d-80.25203362450519!3d27.200378076472097!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88dee229de4c28f7%3A0xe54d8b6ec1f73b9e!2s850%20NW%20Federal%20Hwy%2C%20Stuart%2C%20FL%2034994%2C%20USA!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus"
+    description: "BENJAMIN MOSES INDUSTRIES LTD.",
+    address: "P.P. box -327, MANCHESTER, NH 03105",
+    phone: "",
+    email: "hq@benmoseslimited.com",
+    mapSrc: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2899.412497677467!2d-71.4589945!3d43.0118535!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89e24ed89c7d8f43%3A0xc3b8b1a8bd34a5d!2sManchester%2C%20NH%2003105%2C%20USA!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus"
   };
 
 
@@ -136,7 +120,7 @@ const ContactUs = () => {
           Get In Touch With Us
         </h2>
         <p className="text-[20px] py-5 font-semibold uppercase tracking-widest text-[#cc2221] mb-2">
-          MEGA FOUNDRIES | the best industry services
+          benmosesltd | the best industry services
         </p>
         <div className="relative z-10 container mx-auto px-4 text-center">
 
@@ -158,7 +142,7 @@ const ContactUs = () => {
 
           {/* CTA Buttons */}
           <div className="flex flex-col py-5 sm:flex-row items-center justify-center gap-4 mt-8">
-            <Button className="bg-[#cc2221] hover:bg-red-700 text-white px-10 py-7 text-xl rounded-md font-bold shadow-[0_0_20px_rgba(204,34,33,0.4)] transition-all transform hover:scale-105">
+            <Button className="bg-[#cc2221] hover:bg-[#cc2221] text-white px-10 py-7 text-xl rounded-md font-bold shadow-[0_0_20px_rgba(204,34,33,0.4)] transition-all transform hover:scale-105">
               Explore Capabilities
             </Button>
             <Button variant="outline" className="px-10 text-[#cc2221] border-2 border-[#cc2221] py-7 text-xl  hover:bg-white/10 backdrop-blur-sm">
@@ -166,24 +150,23 @@ const ContactUs = () => {
             </Button>
           </div>
         </div>
-        <p className="text-[18px] text-gray-700 max-w-4xl mx-auto mb-16">
+        <p className="text-[18px] text-black max-w-4xl mx-auto mb-16">
           Engage with dedicated experts
         </p>
       </div>
-      <div className="bg-gray-50 min-h-screen px-4 sm:px-6 lg:px-8">
+      <div className="bg-white min-h-screen px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto">
           {/* Section 1: Office Locations Cards */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-16 mb-24">
-            <OfficeCard {...canadaData} />
-            <OfficeCard {...usaDataNY} />
-            <OfficeCard {...usaDataFL} />
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-16 mb-24">
+            <OfficeCard {...hqData} />
+            <OfficeCard {...registeredData} />
           </div>
           {/* Section 2: Form Header Text */}
           <div className="text-center mb-12">
             <h4 className="text-[#cc2221] font-bold uppercase tracking-wider mb-3">
-              MEGA FOUNDRIES | SEND US A MESSAGE
+              benmosesltd | SEND US A MESSAGE
             </h4>
-            <p className="text-gray-500">
+            <p className="text-[#CC0000]">
               The next-generation platform for industrial trade.
             </p>
           </div>
@@ -193,10 +176,10 @@ const ContactUs = () => {
 
               {/* Left Side Text Content (takes 2/5 columns on large screens) */}
               <div className="lg:col-span-2 space-y-6">
-                <h2 className="text-3xl md:text-4xl text-gray-800">
+                <h2 className="text-3xl md:text-4xl text-black">
                   Send Your Inquiry. <span className="font-bold block mt-2">We Will Respond Shortly.</span>
                 </h2>
-                <p className="text-gray-500 leading-relaxed">
+                <p className="text-[#CC0000] leading-relaxed">
                   We are committed to exceeding your expectations. Feel free to send us your questions or suggestions—we are here to listen and assist.
                 </p>
               </div>
@@ -210,7 +193,7 @@ const ContactUs = () => {
                         type="text"
                         id="name"
                         placeholder="Name"
-                        className="bg-gray-50 border-gray-200"
+                        className="bg-white border-[#cc2221]"
                       />
                     </div>
                     <div>
@@ -218,7 +201,7 @@ const ContactUs = () => {
                         type="email"
                         id="email"
                         placeholder="Email"
-                        className="bg-gray-50 border-gray-200"
+                        className="bg-white border-[#cc2221]"
                       />
                     </div>
                   </div>
@@ -228,7 +211,7 @@ const ContactUs = () => {
                       type="text"
                       id="subject"
                       placeholder="Subject"
-                      className="bg-gray-50 border-gray-200 "
+                      className="bg-white border-[#cc2221] "
                     />
                   </div>
 
@@ -236,7 +219,7 @@ const ContactUs = () => {
                     <Textarea
                       id="message"
                       placeholder="Your Message"
-                      className="min-h-[150px] bg-gray-50 border-gray-200  resize-none"
+                      className="min-h-[150px] bg-white border-[#cc2221]  resize-none"
                     />
                   </div>
 
@@ -244,7 +227,7 @@ const ContactUs = () => {
                     <Button
                       type="submit"
                       variant="outline"
-                      className="h-auto py-2 px-4 border border-[#cc2221] text-[#cc2221] hover:bg-red-50 hover:text-[#cc2221] font-semibold text-base transition-all duration-300"
+                      className="h-auto py-2 px-4 border border-[#cc2221] text-[#cc2221] hover:bg-white hover:text-[#cc2221] font-semibold text-base transition-all duration-300"
                     >
                       Submit Request!
                     </Button>

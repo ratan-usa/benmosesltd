@@ -90,24 +90,24 @@ const Navbar = () => {
                     return (
                         <DropdownMenu key={item.label}>
                             <DropdownMenuTrigger className="flex items-center gap-2 group outline-none cursor-pointer">
-                                <div className='text-neutral-600 group-hover:text-[#cc2221] transition-colors'>
+                                <div className='text-[#CC0000] group-hover:text-[#cc2221] transition-colors'>
                                     <item.icon size={28} strokeWidth={1.5} />
                                 </div>
                                 <div className="flex flex-col justify-center text-left">
-                                    <p className='text-sm text-neutral-500 leading-tight'>{item.label}</p>
-                                    <p className='text-xs font-bold text-neutral-800 group-hover:text-[#cc2221] transition-colors'>{item.content}</p>
+                                    <p className='text-sm text-[#CC0000] leading-tight'>{item.label}</p>
+                                    <p className='text-xs font-bold text-black group-hover:text-[#cc2221] transition-colors'>{item.content}</p>
                                 </div>
                             </DropdownMenuTrigger>
-                            <DropdownMenuContent align="end" className="w-[420px] p-3 bg-white border border-gray-100 shadow-lg rounded-md">
+                            <DropdownMenuContent align="end" className="w-[420px] p-3 bg-white border border-[#cc2221] shadow-lg rounded-md">
                                 <div className="grid grid-cols-2 gap-2">
                                     {loginOptions.map((group) => (
                                         <div key={group.id} className="space-y-1">
-                                            <h4 className="text-[13px] font-semibold text-gray-500 px-2">{group.title}</h4>
+                                            <h4 className="text-[13px] font-semibold text-[#CC0000] px-2">{group.title}</h4>
                                             {group.links.map((item) => (
                                                 <DropdownMenuItem key={item.href} asChild>
-                                                    <Link href={item.href} className="cursor-pointer flex items-center gap-2 py-2 hover:bg-red-50 rounded px-2 group">
+                                                    <Link href={item.href} className="cursor-pointer flex items-center gap-2 py-2 hover:bg-white rounded px-2 group">
                                                         <ChevronRight className="w-4 h-4 text-[#cc2221] opacity-0 group-hover:opacity-100 transition-opacity" />
-                                                        <span className="font-medium text-[13px] text-gray-700 group-hover:text-[#cc2221]">{item.label}</span>
+                                                        <span className="font-medium text-[13px] text-black group-hover:text-[#cc2221]">{item.label}</span>
                                                     </Link>
                                                 </DropdownMenuItem>
                                             ))}
@@ -120,12 +120,12 @@ const Navbar = () => {
                 }
                 return (
                     <Link className='flex items-center gap-2 group' key={item.label} href={item.href}>
-                        <div className='text-neutral-600 group-hover:text-[#cc2221] transition-colors'>
+                        <div className='text-[#CC0000] group-hover:text-[#cc2221] transition-colors'>
                             <item.icon size={28} strokeWidth={1.5} />
                         </div>
                         <div className="flex flex-col justify-center">
-                            <p className='text-sm text-neutral-500 leading-tight'>{item.label}</p>
-                            <p className='text-xs font-bold text-neutral-800 group-hover:text-[#cc2221] transition-colors'>{item.content}</p>
+                            <p className='text-sm text-[#CC0000] leading-tight'>{item.label}</p>
+                            <p className='text-xs font-bold text-black group-hover:text-[#cc2221] transition-colors'>{item.content}</p>
                         </div>
                     </Link>
                 )
@@ -142,24 +142,24 @@ const Navbar = () => {
                         <div className="w-full lg:w-auto flex justify-between item-start gap-6 shrink-0">
                             <div className='flex flex-col gap-4'>
                                 <div className="items-center gap-4 hidden lg:flex">
-                                    <Link href={'/'} className="shrink-0"><Image src={'/MEGA FOUNDRIES.png'} alt='Mega Foundries' height={80} width={80} className="object-contain h-12 w-12 sm:h-16 sm:w-16 lg:h-20 lg:w-20" /></Link>
-                                    <Link href={'/'} className="shrink-0"><Image src={'/MEGA METALS.png'} alt='Fabricator' height={80} width={80} className="object-contain h-12 w-12 sm:h-16 sm:w-16 lg:h-20 lg:w-20" /></Link>
-                                    <Link href={'/'} className="shrink-0"><Image src={'/MEGA FABRICATORS.png'} alt='Fabricator' height={80} width={80} className="object-contain h-24 w-24 sm:h-16 sm:w-16 lg:h-20 lg:w-20" /></Link>
+                                    <Link href={'/'} className="shrink-0"><Image src={'/Metalverse.png'} alt='benmosesltd' height={80} width={80} className="object-contain h-12 w-12 sm:h-16 sm:w-16 lg:h-20 lg:w-20" /></Link>
+                                    <Link href={'/'} className="shrink-0"><Image src={'/MEGA INDUSTRIES.png'} alt='Fabricator' height={80} width={80} className="object-contain h-12 w-12 sm:h-16 sm:w-16 lg:h-20 lg:w-20" /></Link>
+                                    <Link href={'/'} className="shrink-0"><Image src={'/PAVING-RISERS-LOGO.png'} alt='Fabricator' height={80} width={80} className="object-contain h-24 w-24 sm:h-16 sm:w-16 lg:h-20 lg:w-20" /></Link>
                                 </div> 
                             </div>
                             <div className="pt-2 lg:hidden">
                                 <div className="grid grid-cols-7 gap-4 items-center justify-items-center">
-                                    <Image src={'/MEGA FOUNDRIES.png'} alt='Mega' width={60} height={60} className="object-contain h-12 w-12" />
-                                    <Image src={'/MEGA FABRICATORS.png'} alt='Fabricator' width={60} height={60} className="object-contain h-12 w-12" />
+                                    <Image src={'/Metalverse.png'} alt='Mega' width={60} height={60} className="object-contain h-12 w-12" />
+                                    <Image src={'/PAVING-RISERS-LOGO.png'} alt='Fabricator' width={60} height={60} className="object-contain h-12 w-12" />
                                     <Image src={'/MEGA INDUSTRIES.png'} alt='Fabricator' width={60} height={60} className="object-contain h-12 w-12" />
-                                    <Image src={'/MEGA METALS.png'} alt='Fabricator' width={100} height={100} className="object-contain h-24 w-24" />
-                                    <Image src={'/CANADA FOUNDRIES.png'} alt='Fabricator' width={60} height={60} className="object-contain h-12 w-12" />
-                                    <Image src={'/MEGA FORGE.png'} alt='Forge' width={60} height={60} className="object-contain h-12 w-12" />
-                                    <Image src={'/MEGA MOLDS.png'} alt='Canada' width={60} height={60} className="object-contain h-12 w-12" />
+                                    <Image src={'/MEGA INDUSTRIES.png'} alt='Fabricator' width={100} height={100} className="object-contain h-24 w-24" />
+                                    <Image src={'/pxg.png'} alt='Fabricator' width={60} height={60} className="object-contain h-12 w-12" />
+                                    <Image src={'/waterworks Industries.png'} alt='Forge' width={60} height={60} className="object-contain h-12 w-12" />
+                                    <Image src={'/PEG.png'} alt='Canada' width={60} height={60} className="object-contain h-12 w-12" />
                                 </div>
                             </div>
                             <div className="flex items-center gap-2 lg:hidden">
-                                <button onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)} className="p-2 text-neutral-600 hover:text-[#cc2221] transition-colors">
+                                <button onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)} className="p-2 text-[#CC0000] hover:text-[#cc2221] transition-colors">
                                     {isMobileMenuOpen ? <X size={28} /> : <Menu size={28} />}
                                 </button>
                             </div>
@@ -183,13 +183,13 @@ const Navbar = () => {
                         <div className="hidden lg:flex flex-col justify-between items-end">
                             <div className="flex items-center gap-4">
                                 <Link href={'/'} className="shrink-0">
-                                    <Image src={'/MEGA MOLDS.png'} alt='Molds' height={80} width={80} className="object-contain h-24 w-24" />
+                                    <Image src={'/PEG.png'} alt='Molds' height={80} width={80} className="object-contain h-24 w-24" />
                                 </Link>
                                 <Link href={'/'} className="shrink-0">
-                                    <Image src={'/MEGA FORGE.png'} alt='Forge' height={80} width={80} className="object-contain h-24 w-24" />
+                                    <Image src={'/waterworks Industries.png'} alt='Forge' height={80} width={80} className="object-contain h-24 w-24" />
                                 </Link>
                                 <Link href={'/'} className="shrink-0">
-                                    <Image src={'/CANADA FOUNDRIES.png'} alt='Canada' height={80} width={80} className="object-contain h-24 w-24" />
+                                    <Image src={'/pxg.png'} alt='Canada' height={80} width={80} className="object-contain h-24 w-24" />
                                 </Link>
                             </div>
                             <div>
@@ -207,20 +207,20 @@ const Navbar = () => {
                         {/* === LEFT SECTION (Logos) === */}
                         <div className="w-full lg:w-auto flex flex-col justify-between items-start shrink-0">
                             <div className="flex items-center gap-4 lg:flex"> {/* Added mt-2 to align with center logo text baseline if needed */}
-                                <Link href={'/'} className="shrink-0">
-                                    <Image src={'/MEGA FOUNDRIES.png'} alt='Mega Foundries' height={80} width={80} className="object-contain h-14 w-14 lg:h-18   lg:w-24" />
+                                <Link href={'https://www.metalverseltd.com/'} target="_blank" rel="noopener noreferrer" className="shrink-0">
+                                    <Image src={'/Metalverse.png'} alt='benmosesltd' height={80} width={80} className="object-contain h-14 w-14 lg:h-18   lg:w-24" />
                                 </Link>
-                                <Link href={'/'} className="shrink-0">
-                                    <Image src={'/MEGA METALS.png'} alt='Fabricator' height={80} width={80} className="object-contain h-14 w-14 lg:h-18  lg:w-24" />
+                                <Link href={'https://mega-foundrieshk.vercel.app/'} target="_blank" rel="noopener noreferrer" className="shrink-0">
+                                    <Image src={'/MEGA INDUSTRIES.png'} alt='Fabricator' height={80} width={80} className="object-contain h-14 w-14 lg:h-18  lg:w-24" />
                                 </Link>
-                                <Link href={'/'} className="shrink-0">
-                                    <Image src={'/MEGA FABRICATORS.png'} alt='Fabricator' height={80} width={80} className="object-contain h-14 w-14 lg:h-18     lg:w-24" />
+                                <Link href={'https://www.pavingrisers.com/'} target="_blank" rel="noopener noreferrer" className="shrink-0">
+                                    <Image src={'/PAVING-RISERS-LOGO.png'} alt='Fabricator' height={80} width={80} className="object-contain h-14 w-14 lg:h-18     lg:w-24" />
                                 </Link>
                             </div>
                             {/* ... Mobile Menu Button code ... */}
                             {/* 2. User Menu (Aligned Bottom) */}
                             <div className="mt-4">
-                                <h1 className='text-xl md:text-2xl text-[#cc2221] flex gap-4 items-center'>Globally Connected <ChevronDownIcon className='h-8 w-8 text-gray-800 ' /></h1>
+                                <h1 className='text-xl md:text-2xl text-[#cc2221] flex gap-4 items-center'>Globally Connected <ChevronDownIcon className='h-8 w-8 text-black ' /></h1>
                             </div>
                         </div>
 
@@ -229,8 +229,8 @@ const Navbar = () => {
                             {/* Logo */}
                             <Link href={'/'} className="shrink-0 flex items-center justify-center">
                                 <Image
-                                    src={'/MEGA INDUSTRIES2.png'}
-                                    alt='Mega Industries'
+                                    src={'/logo.png'}
+                                    alt='benmosesltd'
                                     width={400}
                                     height={120}
                                     className="object-contain h-16 w-auto lg:h-20" // Adjusted height
@@ -250,14 +250,14 @@ const Navbar = () => {
 
                             {/* 1. Logos (Aligned Top) */}
                             <div className="flex items-center gap-4"> {/* mt-2 matches Left Section */}
-                                <Link href={'/'} className="shrink-0">
-                                    <Image src={'/MEGA MOLDS.png'} alt='Molds' height={80} width={80} className="object-contain h-14 w-14 lg:h-18 lg:w-24" />
+                                <Link href={'https://pegvs.vercel.app/'} target="_blank" rel="noopener noreferrer" className="shrink-0">
+                                    <Image src={'/PEG.png'} alt='Molds' height={80} width={80} className="object-contain h-14 w-14 lg:h-18 lg:w-24" />
                                 </Link>
-                                <Link href={'/'} className="shrink-0">
-                                    <Image src={'/MEGA FORGE.png'} alt='Forge' height={80} width={80} className="object-contain h-14 w-14 lg:h-18 lg:w-24" />
+                                <Link href={'https://waterworksdc.vercel.app/'} target="_blank" rel="noopener noreferrer" className="shrink-0">
+                                    <Image src={'/waterworks Industries.png'} alt='Forge' height={80} width={80} className="object-contain h-14 w-14 lg:h-18 lg:w-24" />
                                 </Link>
-                                <Link href={'/'} className="shrink-0">
-                                    <Image src={'/CANADA FOUNDRIES.png'} alt='Canada' height={80} width={80} className="object-contain h-14 w-14 lg:h-18 lg:w-24" />
+                                <Link href={'https://precast-xchangehj-indol.vercel.app/'} target="_blank" rel="noopener noreferrer" className="shrink-0">
+                                    <Image src={'/pxg.png'} alt='Canada' height={80} width={80} className="object-contain h-14 w-14 lg:h-18 lg:w-24" />
                                 </Link>
                             </div>
 
@@ -273,24 +273,24 @@ const Navbar = () => {
 
                 {/* === MOBILE MENU DRAWER === */}
                 {isMobileMenuOpen && (
-                    <div className="lg:hidden bg-neutral-50 border-t border-neutral-200 px-4 py-4 shadow-inner space-y-4 h-[calc(100vh-80px)] overflow-y-auto">
+                    <div className="lg:hidden bg-white border-t border-[#cc2221] px-4 py-4 shadow-inner space-y-4 h-[calc(100vh-80px)] overflow-y-auto">
                         {topMenuItems.map((item) => (
                             <div key={item.label}>
                                 {item.isLogin ? (
-                                    <div className="space-y-2 bg-white p-3 rounded-lg border border-gray-100">
+                                    <div className="space-y-2 bg-white p-3 rounded-lg border border-[#cc2221]">
                                         <div className='flex items-center gap-4 text-[#cc2221] mb-3'>
                                             <item.icon size={24} />
                                             <div>
-                                                <p className='text-xs text-neutral-500'>{item.label}</p>
+                                                <p className='text-xs text-[#CC0000]'>{item.label}</p>
                                                 <p className='text-sm font-bold'>Select Login Type</p>
                                             </div>
                                         </div>
                                         <div className="grid grid-cols-2 gap-3 px-1">
                                             {loginOptions.map((group) => (
                                                 <div key={group.id} className="space-y-1">
-                                                    <h4 className="text-[12px] font-semibold text-gray-500 pl-1">{group.title}</h4>
+                                                    <h4 className="text-[12px] font-semibold text-[#CC0000] pl-1">{group.title}</h4>
                                                     {group.links.map((link) => (
-                                                        <Link key={link.href} href={link.href} className="flex items-center gap-2 p-2 rounded text-[13px] text-neutral-600 hover:bg-red-50 hover:text-[#cc2221]">
+                                                        <Link key={link.href} href={link.href} className="flex items-center gap-2 p-2 rounded text-[13px] text-[#CC0000] hover:bg-white hover:text-[#cc2221]">
                                                             <ChevronRight className="w-3 h-3" />
                                                             {link.label}
                                                         </Link>
@@ -303,8 +303,8 @@ const Navbar = () => {
                                     <Link className='flex items-center gap-4 p-2 rounded-lg hover:bg-white hover:shadow-sm transition-all' href={item.href}>
                                         <div className='text-[#cc2221]'><item.icon size={24} /></div>
                                         <div>
-                                            <p className='text-xs text-neutral-500'>{item.label}</p>
-                                            <p className='text-sm font-bold text-neutral-800'>{item.content}</p>
+                                            <p className='text-xs text-[#CC0000]'>{item.label}</p>
+                                            <p className='text-sm font-bold text-black'>{item.content}</p>
                                         </div>
                                     </Link>
                                 )}
@@ -333,7 +333,7 @@ const Navbar = () => {
                         </div>
 
                         <div className="flex items-center gap-2 lg:hidden ml-auto">
-                            <button onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)} className="p-2 text-neutral-600">
+                            <button onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)} className="p-2 text-[#CC0000]">
                                 {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
                             </button>
                         </div>

@@ -105,7 +105,7 @@ export const menuData = {
     label: 'WATER WORKS CASTINGS',
     icon: DropletsIcon, // or any icon you prefer
     bannerImage: '/assets/image2.jpeg',
-    color: 'bg-blue-100 text-blue-900',
+    color: 'bg-white text-black',
 
     categories: [
 
@@ -312,7 +312,7 @@ export const menuData = {
   //   label: 'PRECAST & MOLDS',
   //   icon: Shapes, // choose any lucide icon you like
   //   bannerImage: '/assets/image4.jpg',
-  //   color: 'bg-orange-100 text-orange-900',
+  //   color: 'bg-white text-black',
 
   //   categories: [
 
@@ -521,7 +521,7 @@ export const menuData = {
     label: 'BUILDING SUPPLY',
     icon: Building2, // choose any lucide icon you like
     bannerImage: '/assets/image5.jpeg',
-    color: 'bg-stone-100 text-stone-900',
+    color: 'bg-white text-black',
 
     categories: [
 
@@ -634,7 +634,7 @@ export const menuData = {
     label: 'TREE GRATES',
     icon: TreePineIcon, // choose any lucide icon you prefer
     bannerImage: '/assets/image6.jpg',
-    color: 'bg-green-100 text-green-900',
+    color: 'bg-white text-black',
 
     categories: [
 
@@ -730,7 +730,7 @@ export const menuData = {
     label: 'MINING PRODUCTS',
     icon: Pickaxe, // pick any lucide icon you like
     bannerImage: '/assets/image7.jpeg',
-    color: 'bg-stone-100 text-stone-900',
+    color: 'bg-white text-black',
 
     categories: [
 
@@ -853,7 +853,7 @@ export const menuData = {
     label: 'FABRICATION PRODUCTS',
     icon: Wrench, // choose any lucide icon you prefer
     bannerImage: '/assets/image8.jpeg',
-    color: 'bg-gray-100 text-gray-900',
+    color: 'bg-white text-black',
 
     categories: [
 
@@ -1045,7 +1045,7 @@ export const menuData = {
   //   label: 'PETRO PRODUCTS',
   //   icon: Flame, // choose any lucide icon you prefer
   //   bannerImage: '/assets/image9.jpeg',
-  //   color: 'bg-amber-100 text-amber-900',
+  //   color: 'bg-white text-black',
 
   //   categories: [
 
@@ -1141,7 +1141,7 @@ export const menuData = {
   //   label: 'MONITORING WELLS',
   //   icon: LocateIcon, // choose any lucide icon you prefer
   //   bannerImage: '/assets/image17.jpg',
-  //   color: 'bg-cyan-100 text-cyan-900',
+  //   color: 'bg-white text-black',
 
   //   categories: [
 
@@ -1236,7 +1236,7 @@ export const menuData = {
   //   label: 'WATER WORKS TOOLS',
   //   icon: Wrench, // choose any lucide icon
   //   bannerImage: '/assets/image11.jpg',
-  //   color: 'bg-sky-100 text-sky-900',
+  //   color: 'bg-white text-black',
 
   //   categories: [
 
@@ -1332,7 +1332,7 @@ export const menuData = {
     label: 'IRRIGATION PRODUCTS',
     icon: Droplets, // choose any lucide icon you like
     bannerImage: '/assets/image12.jpg',
-    color: 'bg-green-100 text-green-900',
+    color: 'bg-white text-black',
 
     categories: [
 
@@ -1462,7 +1462,7 @@ export const menuData = {
     label: 'FORGINGS',
     icon: Hammer, // choose any lucide icon
     bannerImage: '/assets/image13.jpg',
-    color: 'bg-orange-100 text-orange-900',
+    color: 'bg-white text-black',
 
     categories: [
 
@@ -1575,7 +1575,7 @@ export const menuData = {
     label: 'MARINE CASTING',
     icon: Anchor, // choose any lucide icon you like
     bannerImage: '/assets/image14.jpeg',
-    color: 'bg-blue-100 text-blue-900',
+    color: 'bg-white text-black',
 
     categories: [
 
@@ -1671,7 +1671,7 @@ export const menuData = {
     label: 'EARTH MOVING EQUIPMENTS',
     icon: Truck, // choose any lucide icon you like
     bannerImage: '/assets/image15.jpeg',
-    color: 'bg-yellow-100 text-yellow-900',
+    color: 'bg-white text-black',
 
     categories: [
 
@@ -1810,7 +1810,7 @@ export const menuData = {
     label: 'CUSTOM MANUFACTURING',
     icon: Wrench, // pick any lucide icon you prefer
     bannerImage: '/assets/image16.jpg',
-    color: 'bg-indigo-100 text-indigo-900',
+    color: 'bg-white text-black',
 
     categories: [
 
@@ -1906,7 +1906,7 @@ export const menuData = {
     label: 'FORGE SHOP PRODUCTS',
     icon: Hammer, // choose any lucide icon you like
     bannerImage: '/assets/image17.jpg',
-    color: 'bg-red-100 text-red-900',
+    color: 'bg-white text-black',
 
     categories: [
 
@@ -2002,7 +2002,7 @@ export const menuData = {
     label: 'INDUSTRIAL MACHINERY',
     icon: Factory, // choose any lucide icon you prefer
     bannerImage: '/assets/image18.jpeg',
-    color: 'bg-gray-100 text-gray-900',
+    color: 'bg-white text-black',
 
     categories: [
 
@@ -2098,7 +2098,7 @@ export const menuData = {
     label: 'SNOW PLOUGH',
     icon: Snowflake, // choose any lucide icon you like
     bannerImage: '/assets/image20.jpeg',
-    color: 'bg-blue-100 text-blue-900',
+    color: 'bg-white text-black',
 
     categories: [
 
@@ -2193,7 +2193,7 @@ export const menuData = {
     label: 'METALS & ALLOYS',
     icon: Zap, // choose any lucide icon you prefer
     bannerImage: '/assets/image6.jpg',
-    color: 'bg-slate-100 text-slate-900',
+    color: 'bg-white text-black',
 
     categories: [
 
@@ -2364,7 +2364,7 @@ export const menuData = {
     label: 'CUSTOM OFFERINGS',
     icon: Hammer, // choose any lucide icon you prefer
     bannerImage: '/assets/image2.jpeg',
-    color: 'bg-purple-100 text-purple-900',
+    color: 'bg-white text-black',
 
     categories: [
 
@@ -2477,7 +2477,7 @@ export const menuData = {
     label: 'MARINE CASTINGS',
     icon: Anchor, // choose any lucide icon
     bannerImage: '/assets/marine_castings/marine_castings3.jpeg',
-    color: 'bg-blue-100 text-blue-900',
+    color: 'bg-white text-black',
 
     categories: [
 
@@ -2572,7 +2572,7 @@ export const menuData = {
     label: 'CATHODIC PROTECTION',
     icon: ShieldCheck, // choose any lucide icon
     bannerImage: '/assets/image5.jpeg',
-    color: 'bg-orange-100 text-orange-900',
+    color: 'bg-white text-black',
 
     categories: [
 

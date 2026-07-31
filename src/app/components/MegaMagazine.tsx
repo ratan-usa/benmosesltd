@@ -100,7 +100,7 @@ export default function MegaMagazine() {
       {/* Absolute strict fluid full width padding */}
       <div className="w-full px-4 sm:px-6 lg:px-10">
         
-        {/* TOP ROW: Mega Foundries Custom Header Banner */}
+        {/* TOP ROW: benmosesltd Custom Header Banner */}
         <div className="w-full bg-[#141414] border border-zinc-900 p-6 mb-8 flex flex-col md:flex-row items-center justify-between rounded-xs gap-4">
           <div className="flex items-center gap-3">
             <div className="text-2xl font-black tracking-tighter text-white">
@@ -112,7 +112,7 @@ export default function MegaMagazine() {
             </span>
           </div>
           <div className="text-center md:text-right text-xs text-zinc-400 font-mono">
-            CALL: (512) 782-8880 <span className="mx-2 text-zinc-700">•</span> VISIT: WWW.MEGAFOUNDRIES.COM
+            CALL: (512) 782-8880 <span className="mx-2 text-zinc-700">•</span> VISIT: WWW.benmosesltd.COM
           </div>
         </div>
 

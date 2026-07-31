@@ -90,7 +90,7 @@ const FixedQuoteBtn = () => {
 
         {/* C. Email */}
         <Link
-          href="mailto:sales@megafoundries.com"
+          href="mailto:sales@benmosesltd.com"
           className="
             w-12 h-12 flex items-center justify-center 
             bg-[#cc2221] hover:bg-[#b01e1d] text-white 
