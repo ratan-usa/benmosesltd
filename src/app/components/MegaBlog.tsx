@@ -67,12 +67,12 @@ export default function MegaBlog() {
             </span>
             <h2 className="text-5xl md:text-7xl font-black tracking-tighter uppercase leading-none">
               The Melt <br />
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-white via-zinc-400 to-zinc-700">
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-white via-zinc-100 to-zinc-700">
                 Logistics
               </span>
             </h2>
           </div>
-          <p className="text-zinc-500 text-sm max-w-sm font-medium leading-relaxed">
+          <p className="text-white text-sm max-w-sm font-medium leading-relaxed">
             Raw industrial perspectives, deep metallurgical studies, and infrastructure updates directly from the manufacturing floor of benmosesltd.
           </p>
         </div>
@@ -101,7 +101,7 @@ export default function MegaBlog() {
                 {/* 2. Main Textual Segment */}
                 <div className="lg:col-span-6 flex flex-col justify-center pr-0 lg:pr-10">
                   {/* Meta Details Row */}
-                  <div className="flex flex-wrap gap-4 text-xs text-zinc-500 mb-3 font-mono">
+                  <div className="flex flex-wrap gap-4 text-xs text-white mb-3 font-mono">
                     <span className="flex items-center gap-1">
                       <User className="w-3 h-3 text-[#cc2221]" /> {post.author}
                     </span>
@@ -118,7 +118,7 @@ export default function MegaBlog() {
                   </Link>
 
                   {/* Excerpt */}
-                  <p className="text-zinc-400 text-sm leading-relaxed max-w-xl font-light">
+                  <p className="text-white text-sm leading-relaxed max-w-xl font-light">
                     {post.excerpt}
                   </p>
                 </div>

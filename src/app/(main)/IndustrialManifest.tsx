@@ -61,7 +61,7 @@ export default function IndustrialManifest() {
             <p className="text-xs font-mono uppercase tracking-widest text-[#cc2221] mb-2 font-bold">
               Operational Paradigm
             </p>
-            <p className="text-zinc-400 text-sm leading-relaxed font-light">
+            <p className="text-white text-sm leading-relaxed font-light">
               We eliminated the sequential lag of traditional manufacturing. By unifying pattern design, alloy formulation, and automated molding, we process the entire lifecycle in parallel.
             </p>
           </div>
@@ -72,14 +72,14 @@ export default function IndustrialManifest() {
           <div className="absolute top-0 right-0 w-96 h-96 bg-gradient-to-bl from-[#cc2221]/10 via-transparent to-transparent pointer-events-none" />
           
           <div className="relative z-10 max-w-4xl">
-            <span className="text-xs font-mono uppercase tracking-[0.2em] font-semibold text-zinc-500 block mb-2">
+            <span className="text-xs font-mono uppercase tracking-[0.2em] font-semibold text-[#cc2221] block mb-2">
               Foundry Velocity Architecture
             </span>
             <h3 className="text-3xl sm:text-5xl md:text-6xl font-black uppercase tracking-tight text-white mb-6 leading-tight">
               CONCEPTION TO INCEPTION <br className="hidden sm:inline" /> 
               <span className="text-[#cc2221]">ALL IN ONE GO</span>
             </h3>
-            <p className="text-zinc-400 text-base max-w-2xl font-light leading-relaxed mb-8">
+            <p className="text-white text-base max-w-2xl font-light leading-relaxed mb-8">
               No intermediary standard hand-offs. benmosesltd integrates rapid metallurgical prototyping straight into heavy industrial mass production lines, flashing raw blueprints into solid iron castings flawlessly.
             </p>
             
@@ -102,7 +102,7 @@ export default function IndustrialManifest() {
               <div>
                 {/* Meta Phase Numbering */}
                 <div className="flex items-center justify-between mb-6 border-b border-zinc-900/50 pb-4">
-                  <span className="text-[10px] font-mono uppercase tracking-wider text-zinc-500 font-bold">
+                  <span className="text-[10px] font-mono uppercase tracking-wider text-white font-bold">
                     {step.label}
                   </span>
                   <div className="w-8 h-8 bg-[#141414] border border-zinc-800 flex items-center justify-center rounded-xs group-hover:border-[#cc2221]/50 transition-colors">
@@ -114,7 +114,7 @@ export default function IndustrialManifest() {
                 <h4 className="text-lg font-bold text-white mb-2 tracking-tight group-hover:text-[#cc2221] transition-colors duration-200">
                   {step.title}
                 </h4>
-                <p className="text-zinc-500 text-xs leading-relaxed font-light group-hover:text-zinc-400 transition-colors duration-300">
+                <p className="text-white text-xs leading-relaxed font-light group-hover:text-white transition-colors duration-300">
                   {step.description}
                 </p>
               </div>
@@ -122,7 +122,7 @@ export default function IndustrialManifest() {
               {/* Seamless Sync Status Light */}
               <div className="mt-6 pt-4 border-t border-zinc-900/50 flex items-center gap-2">
                 <span className="w-1.5 h-1.5 bg-[#cc2221] rounded-full animate-pulse" />
-                <span className="text-[9px] font-mono uppercase tracking-widest text-zinc-600 font-bold">
+                <span className="text-[9px] font-mono uppercase tracking-widest text-white font-bold">
                   Synchronous Thread
                 </span>
               </div>

@@ -167,7 +167,7 @@ export default function Product3DShowcase() {
                       )}
                     >
                       {/* Thumbnail Placeholder Window */}
-                      <div className="relative w-24 h-16 bg-zinc-900 rounded-none overflow-hidden shrink-0 flex items-center justify-center border border-zinc-800">
+                      <div className="relative w-24 h-16 bg-white rounded-none overflow-hidden shrink-0 flex items-center justify-center border border-zinc-800">
                         <Image 
                           src={video.thumbnail} 
                           alt="thumb" 
@@ -186,7 +186,7 @@ export default function Product3DShowcase() {
                         <h5 className={cn("font-bold text-xs uppercase tracking-wide leading-tight mb-1 transition-colors", isCurrent ? "text-[#cc2221]" : "text-white group-hover:text-[#cc2221]")}>
                           {video.title}
                         </h5>
-                        <p className="text-[11px] text-gray-400 line-clamp-1">{video.description}</p>
+                        <p className="text-[11px] text-white line-clamp-1">{video.description}</p>
                       </div>
                     </div>
                   );
@@ -195,7 +195,7 @@ export default function Product3DShowcase() {
             </div>
 
             {/* Bottom Technical Assets Outbound Request */}
-            <div className="mt-6 pt-4 border-t border-zinc-900 text-left w-full">
+            <div className="mt-6  border border-[#cc2221] text-left w-full">
                <Button variant="outline" className="w-full text-xs text-white bg-transparent border-zinc-800 hover:bg-white hover:text-black font-black uppercase tracking-wider h-11 rounded-none transition-colors">
                  Request CAD / BIM Files <ChevronRight className="w-3 h-3 ml-2" />
                </Button>

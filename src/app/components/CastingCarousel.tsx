@@ -85,7 +85,7 @@ export default function MetalDirectory() {
             Material Specifications
           </span>
           <h2 className="text-4xl md:text-6xl font-black uppercase tracking-tighter">
-            Primary Metals <span className="text-zinc-600">& Alloys</span>
+            Primary Metals <span className="text-[#cc2221]">& Alloys</span>
           </h2>
         </div>
 
@@ -105,15 +105,15 @@ export default function MetalDirectory() {
                     flex items-center justify-between group
                     ${isActive 
                       ? "bg-[#141414] border-[#cc2221] text-white shadow-xl" 
-                      : "bg-[#0f0f0f] border-zinc-900 text-zinc-500 hover:border-zinc-800 hover:text-zinc-300"
+                      : "bg-[#0f0f0f] border-zinc-900 text-white hover:border-zinc-800 hover:text-zinc-300"
                     }
                   `}
                 >
                   <div>
-                    <p className={`text-lg font-bold tracking-tight transition-colors ${isActive ? 'text-[#cc2221]' : 'text-zinc-400 group-hover:text-white'}`}>
+                    <p className={`text-lg font-bold tracking-tight transition-colors ${isActive ? 'text-[#cc2221]' : 'text-white group-hover:text-white'}`}>
                       {metal.name}
                     </p>
-                    <p className="text-xs text-zinc-600 mt-0.5 uppercase tracking-wider font-medium">
+                    <p className="text-xs text-white mt-0.5 uppercase tracking-wider font-medium">
                       {metal.subtitle}
                     </p>
                   </div>
@@ -142,12 +142,12 @@ export default function MetalDirectory() {
               <h3 className="text-3xl md:text-5xl font-black text-white tracking-tight mb-2">
                 {selectedMetal.name}
               </h3>
-              <p className="text-sm font-mono text-zinc-500 uppercase tracking-widest border-b border-zinc-900 pb-6 mb-6">
+              <p className="text-sm font-mono text-white uppercase tracking-widest border-b border-zinc-900 pb-6 mb-6">
                 {selectedMetal.subtitle}
               </p>
 
               {/* Comprehensive Summary Narrative */}
-              <p className="text-zinc-400 text-base leading-relaxed mb-8 font-light">
+              <p className="text-white text-base leading-relaxed mb-8 font-light">
                 {selectedMetal.description}
               </p>
             </div>
@@ -157,7 +157,7 @@ export default function MetalDirectory() {
               
               {/* Formula & Chemical Composition */}
               <div>
-                <span className="flex items-center gap-1.5 text-xs font-bold text-zinc-500 uppercase tracking-wider mb-3">
+                <span className="flex items-center gap-1.5 text-xs font-bold text-[#cc2221] uppercase tracking-wider mb-3">
                   <Activity className="w-3.5 h-3.5 text-[#cc2221]" /> Elemental Composition
                 </span>
                 <div className="font-mono text-sm bg-[#0a0a0a] border border-zinc-900 p-3 text-[#cc2221] rounded-xs font-semibold">
@@ -167,12 +167,12 @@ export default function MetalDirectory() {
 
               {/* Structural Mechanical Characteristics */}
               <div>
-                <span className="flex items-center gap-1.5 text-xs font-bold text-zinc-500 uppercase tracking-wider mb-3">
+                <span className="flex items-center gap-1.5 text-xs font-bold text-white uppercase tracking-wider mb-3">
                   <ShieldAlert className="w-3.5 h-3.5 text-[#cc2221]" /> Core Mechanical Traits
                 </span>
                 <ul className="space-y-1.5">
                   {selectedMetal.properties.map((prop, idx) => (
-                    <li key={idx} className="text-xs text-zinc-400 flex items-center gap-2">
+                    <li key={idx} className="text-xs text-white flex items-center gap-2">
                       <span className="w-1.5 h-1.5 bg-[#cc2221] rounded-full flex-shrink-0" />
                       {prop}
                     </li>

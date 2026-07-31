@@ -127,9 +127,9 @@ const MegaProduct = () => {
         {/* Header Section */}
         <div className="border-b border-zinc-800 pb-6 mb-10">
           <h2 className="text-3xl font-light tracking-wide text-white mb-2">
-            Explore <span className="font-semibold text-[#cc2221]">benmosesltd</span> Products
+            Explore <span className="font-semibold text-[#cc2221]">Our</span> Products
           </h2>
-          <p className="text-sm text-zinc-400">
+          <p className="text-sm text-white">
             Complete line of world-class nodular ductile iron castings (Fe 50007), delivering ultimate durability and engineering modernity to your infrastructure projects.
           </p>
         </div>
@@ -139,7 +139,7 @@ const MegaProduct = () => {
           {categories.map((cat, index) => (
             <button
               key={index}
-              className="px-3 py-2 border border-zinc-800 bg-[#1a1a1a] hover:bg-[#cc2221] hover:border-[#cc2221] text-zinc-300 hover:text-white transition-all duration-200 rounded-sm"
+              className="px-3 py-2 border border-zinc-800 bg-[#1a1a1a] hover:bg-[#cc2221] hover:border-[#cc2221] text-white hover:text-white transition-all duration-200 rounded-sm"
             >
               {cat}
             </button>
@@ -170,7 +170,7 @@ const MegaProduct = () => {
                 <h3 className="text-2xl font-semibold text-white tracking-wide mb-3">
                   {product.title}
                 </h3>
-                <p className="text-zinc-400 text-sm leading-relaxed mb-6 max-w-2xl">
+                <p className="text-white text-sm leading-relaxed mb-6 max-w-2xl">
                   {product.description}
                 </p>
 

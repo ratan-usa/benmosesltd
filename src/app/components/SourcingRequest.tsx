@@ -111,7 +111,7 @@ export default function SourcingRequest() {
                             <h2 className="text-3xl md:text-4xl font-bold mb-4">
                                 Seamless and smart production on your own terms
                             </h2>
-                            <p className="text-gray-300 text-lg">
+                            <p className="text-lg">
                                 Easily submit your sourcing inquiries and receive competitive quotes.
                             </p>
                         </div>
@@ -120,7 +120,7 @@ export default function SourcingRequest() {
                             {benefits.map((item, index) => (
                                 <li key={index} className="flex items-start gap-3">
                                     <CheckCircle2 className="w-6 h-6 text-white shrink-0 mt-0.5" />
-                                    <span className="text-gray-100 text-base leading-relaxed">
+                                    <span className="text-white text-base leading-relaxed">
                                         {item}
                                     </span>
                                 </li>

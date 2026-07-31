@@ -99,6 +99,8 @@ const Footer = () => {
                 <div className="text-sm space-y-1 text-white">
                   <p>49 LEDGEWOOD ROAD</p>
                   <p>MANCHESTER, NH 03104</p>
+                  <a href="mailto:hq@benmoseslimited.com" className="hover:text-white transition-colors duration-200">hq@benmoseslimited.com</a>
+
                 </div>
               </div>
             </div>
@@ -151,16 +153,14 @@ const Footer = () => {
             </div>
 
             <div className="text-right mt-auto pt-8">
-              <h4 className="text-white text-xs font-semibold mb-2">Mailing Address</h4>
-              <div className="text-sm space-y-1 text-white">
-                <p>
-                  <a href="mailto:hq@benmoseslimited.com" className="hover:text-white transition-colors duration-200">hq@benmoseslimited.com</a>
-                </p>
-                <p>
-                  <a href="https://www.benmoseslimited.com" className="hover:text-white transition-colors duration-200" target="_blank" rel="noreferrer">www.benmoseslimited.com</a>
-                </p>
+                <h4 className="text-white text-xs font-semibold mb-2">James Iron Foundries Inc</h4>
+                <div className="text-sm space-y-1 text-white">
+                  <p>3171 Route 9 North</p>
+                  <p>Suite 320 Old Bridge, NJ 08857</p>
+                  <p>Phone: 416 461 0921 / 917 670 3144</p>
+                  <p>Cell: 302 394 3409</p>
+                </div>
               </div>
-            </div>
           </div>
 
         </div>
@@ -186,7 +186,7 @@ const Footer = () => {
                       <li key={link.href}>
                         <Link
                           href={link.href}
-                          className="text-xs text-white hover:text-[#cc2221] transition-colors block"
+                          className="text-xs text-white hover:font-bold transition-colors block"
                         >
                           {link.label}
                         </Link>
