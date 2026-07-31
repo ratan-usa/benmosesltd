@@ -76,8 +76,8 @@ const Footer = () => {
               {/* OPTIMIZED LOGO PLACEMENT: Side by Side */}
               <div className="flex gap-4 mt-6">
                 <div className="bg-white p-2 rounded-lg w-28 h-24 flex items-center justify-center shadow-md hover:scale-105 transition-transform">
-                  <Link href={'https://www.metalverseltd.com/'} target="_blank" rel="noopener noreferrer" className="w-full h-full relative">
-                    <Image src={'/Metalverse.png'} alt='benmosesltd' fill className="object-contain" />
+                  <Link href={'/'} target="_blank" rel="noopener noreferrer" className="w-full h-full relative">
+                    <Image src={'/MEGA METALS.png'} alt='benmosesltd' fill className="object-contain" />
                   </Link>
                 </div>
                 <div className="bg-white p-2 rounded-lg w-28 h-24 flex items-center justify-center shadow-md hover:scale-105 transition-transform">
@@ -99,7 +99,6 @@ const Footer = () => {
                 <div className="text-sm space-y-1 text-white">
                   <p>49 LEDGEWOOD ROAD</p>
                   <p>MANCHESTER, NH 03104</p>
-                  <a href="mailto:hq@benmoseslimited.com" className="hover:text-[#cc2221] transition-colors duration-200">hq@benmoseslimited.com</a>
                 </div>
               </div>
             </div>
@@ -134,32 +133,31 @@ const Footer = () => {
               {/* OPTIMIZED LOGO PLACEMENT: Side by Side */}
               <div className="flex gap-4 justify-end mt-6">
                 <div className="bg-white p-2 rounded-lg w-28 h-24 flex items-center justify-center shadow-md hover:scale-105 transition-transform">
-                  <Link href={'https://pegvs.vercel.app/'} target="_blank" rel="noopener noreferrer" className="w-full h-full relative">
-                    <Image src={'/PEG.png'} alt='Canada Foundries' fill className="object-contain" />
+                  <Link href={'https://www.spkfab.org/'} target="_blank" rel="noopener noreferrer" className="w-full h-full relative">
+                    <Image src={'/SPK-Fabrication.png'} alt='Canada Foundries' fill className="object-contain" />
                   </Link>
                 </div>
                 <div className="bg-white p-2 rounded-lg w-28 h-24 flex items-center justify-center shadow-md hover:scale-105 transition-transform">
-                  <Link href={'https://waterworksdc.vercel.app/'} target="_blank" rel="noopener noreferrer" className="w-full h-full relative">
-                    <Image src={'/waterworks Industries.png'} alt='Mega Forge' fill className="object-contain" />
+                  <Link href={'https://canada-foundriesj.vercel.app/'} target="_blank" rel="noopener noreferrer" className="w-full h-full relative">
+                    <Image src={'/CANADA FOUNDRIES.png'} alt='Mega Forge' fill className="object-contain" />
                   </Link>
                 </div>
                 <div className="bg-white p-2 rounded-lg w-28 h-24 flex items-center justify-center shadow-md hover:scale-105 transition-transform">
-                  <Link href={'https://precast-xchangehj-indol.vercel.app/'} target="_blank" rel="noopener noreferrer" className="w-full h-full relative">
-                    <Image src={'/pxg.png'} alt='Mega Forge' fill className="object-contain" />
+                  <Link href={'https://petdfgfd.vercel.app/'} target="_blank" rel="noopener noreferrer" className="w-full h-full relative">
+                    <Image src={'/pet.png'} alt='Mega Forge' fill className="object-contain" />
                   </Link>
                 </div>
               </div>
             </div>
 
             <div className="text-right mt-auto pt-8">
-              <h4 className="text-white text-xs font-semibold mb-2 uppercase tracking-wider text-[#cc2221]">Notify Party</h4>
+              <h4 className="text-white text-xs font-semibold mb-2">Mailing Address</h4>
               <div className="text-sm space-y-1 text-white">
-                <p>Freight Consultants Inc</p>
-                <p>P.O. BOX -83</p>
-                <p>HEWLETT, NY 11557</p>
-                <p>526 593 8041 | 526 593 8153</p>
                 <p>
-                  <a href="mailto:david@fciworld.com" className="hover:text-[#cc2221] transition-colors duration-200">david@fciworld.com</a>
+                  <a href="mailto:hq@benmoseslimited.com" className="hover:text-white transition-colors duration-200">hq@benmoseslimited.com</a>
+                </p>
+                <p>
+                  <a href="https://www.benmoseslimited.com" className="hover:text-white transition-colors duration-200" target="_blank" rel="noreferrer">www.benmoseslimited.com</a>
                 </p>
               </div>
             </div>

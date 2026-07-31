@@ -88,7 +88,7 @@ export default function Product3DShowcase() {
               </span>
             </div>
             <h2 className="text-3xl md:text-5xl font-black uppercase tracking-tight">
-              3D Product <span className="text-transparent bg-clip-text bg-gradient-to-r from-white to-gray-500">Visualization</span>
+              3D Product <span className="text-[#cc2221]">Visualization</span>
             </h2>
           </div>
 
@@ -140,7 +140,7 @@ export default function Product3DShowcase() {
                 <span className="text-xs text-gray-400 font-mono tracking-wide">{activeVideo.duration} Log Length</span>
               </div>
               <h3 className="text-2xl font-black text-white uppercase tracking-tight">{activeVideo.title}</h3>
-              <p className="text-gray-400 text-sm font-light leading-relaxed max-w-4xl">{activeVideo.description}</p>
+              <p className="text-white text-sm font-light leading-relaxed max-w-4xl">{activeVideo.description}</p>
             </div>
           </div>
 
@@ -186,7 +186,7 @@ export default function Product3DShowcase() {
                         <h5 className={cn("font-bold text-xs uppercase tracking-wide leading-tight mb-1 transition-colors", isCurrent ? "text-[#cc2221]" : "text-white group-hover:text-[#cc2221]")}>
                           {video.title}
                         </h5>
-                        <p className="text-[11px] text-gray-500 line-clamp-1">{video.description}</p>
+                        <p className="text-[11px] text-gray-400 line-clamp-1">{video.description}</p>
                       </div>
                     </div>
                   );

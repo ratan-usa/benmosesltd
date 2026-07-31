@@ -142,20 +142,20 @@ const Navbar = () => {
                         <div className="w-full lg:w-auto flex justify-between item-start gap-6 shrink-0">
                             <div className='flex flex-col gap-4'>
                                 <div className="items-center gap-4 hidden lg:flex">
-                                    <Link href={'/'} className="shrink-0"><Image src={'/Metalverse.png'} alt='benmosesltd' height={80} width={80} className="object-contain h-12 w-12 sm:h-16 sm:w-16 lg:h-20 lg:w-20" /></Link>
+                                    <Link href={'/'} className="shrink-0"><Image src={'/MEGA METALS.png'} alt='benmosesltd' height={80} width={80} className="object-contain h-12 w-12 sm:h-16 sm:w-16 lg:h-20 lg:w-20" /></Link>
                                     <Link href={'/'} className="shrink-0"><Image src={'/MEGA INDUSTRIES.png'} alt='Fabricator' height={80} width={80} className="object-contain h-12 w-12 sm:h-16 sm:w-16 lg:h-20 lg:w-20" /></Link>
                                     <Link href={'/'} className="shrink-0"><Image src={'/PAVING-RISERS-LOGO.png'} alt='Fabricator' height={80} width={80} className="object-contain h-24 w-24 sm:h-16 sm:w-16 lg:h-20 lg:w-20" /></Link>
                                 </div> 
                             </div>
                             <div className="pt-2 lg:hidden">
                                 <div className="grid grid-cols-7 gap-4 items-center justify-items-center">
-                                    <Image src={'/Metalverse.png'} alt='Mega' width={60} height={60} className="object-contain h-12 w-12" />
+                                    <Image src={'/MEGA METALS.png'} alt='Mega' width={60} height={60} className="object-contain h-12 w-12" />
                                     <Image src={'/PAVING-RISERS-LOGO.png'} alt='Fabricator' width={60} height={60} className="object-contain h-12 w-12" />
                                     <Image src={'/MEGA INDUSTRIES.png'} alt='Fabricator' width={60} height={60} className="object-contain h-12 w-12" />
                                     <Image src={'/MEGA INDUSTRIES.png'} alt='Fabricator' width={100} height={100} className="object-contain h-24 w-24" />
-                                    <Image src={'/pxg.png'} alt='Fabricator' width={60} height={60} className="object-contain h-12 w-12" />
-                                    <Image src={'/waterworks Industries.png'} alt='Forge' width={60} height={60} className="object-contain h-12 w-12" />
-                                    <Image src={'/PEG.png'} alt='Canada' width={60} height={60} className="object-contain h-12 w-12" />
+                                    <Image src={'/pet.png'} alt='Fabricator' width={60} height={60} className="object-contain h-12 w-12" />
+                                    <Image src={'/CANADA FOUNDRIES.png'} alt='Forge' width={60} height={60} className="object-contain h-12 w-12" />
+                                    <Image src={'/SPK-Fabrication.png'} alt='Canada' width={60} height={60} className="object-contain h-12 w-12" />
                                 </div>
                             </div>
                             <div className="flex items-center gap-2 lg:hidden">
@@ -183,13 +183,13 @@ const Navbar = () => {
                         <div className="hidden lg:flex flex-col justify-between items-end">
                             <div className="flex items-center gap-4">
                                 <Link href={'/'} className="shrink-0">
-                                    <Image src={'/PEG.png'} alt='Molds' height={80} width={80} className="object-contain h-24 w-24" />
+                                    <Image src={'/SPK-Fabrication.png'} alt='Molds' height={80} width={80} className="object-contain h-24 w-24" />
                                 </Link>
                                 <Link href={'/'} className="shrink-0">
-                                    <Image src={'/waterworks Industries.png'} alt='Forge' height={80} width={80} className="object-contain h-24 w-24" />
+                                    <Image src={'/CANADA FOUNDRIES.png'} alt='Forge' height={80} width={80} className="object-contain h-24 w-24" />
                                 </Link>
                                 <Link href={'/'} className="shrink-0">
-                                    <Image src={'/pxg.png'} alt='Canada' height={80} width={80} className="object-contain h-24 w-24" />
+                                    <Image src={'/pet.png'} alt='Canada' height={80} width={80} className="object-contain h-24 w-24" />
                                 </Link>
                             </div>
                             <div>
@@ -207,8 +207,8 @@ const Navbar = () => {
                         {/* === LEFT SECTION (Logos) === */}
                         <div className="w-full lg:w-auto flex flex-col justify-between items-start shrink-0">
                             <div className="flex items-center gap-4 lg:flex"> {/* Added mt-2 to align with center logo text baseline if needed */}
-                                <Link href={'https://www.metalverseltd.com/'} target="_blank" rel="noopener noreferrer" className="shrink-0">
-                                    <Image src={'/Metalverse.png'} alt='benmosesltd' height={80} width={80} className="object-contain h-14 w-14 lg:h-18   lg:w-24" />
+                                <Link href={'/'} target="_blank" rel="noopener noreferrer" className="shrink-0">
+                                    <Image src={'/MEGA METALS.png'} alt='benmosesltd' height={80} width={80} className="object-contain h-14 w-14 lg:h-18   lg:w-24" />
                                 </Link>
                                 <Link href={'https://mega-foundrieshk.vercel.app/'} target="_blank" rel="noopener noreferrer" className="shrink-0">
                                     <Image src={'/MEGA INDUSTRIES.png'} alt='Fabricator' height={80} width={80} className="object-contain h-14 w-14 lg:h-18  lg:w-24" />
@@ -250,14 +250,14 @@ const Navbar = () => {
 
                             {/* 1. Logos (Aligned Top) */}
                             <div className="flex items-center gap-4"> {/* mt-2 matches Left Section */}
-                                <Link href={'https://pegvs.vercel.app/'} target="_blank" rel="noopener noreferrer" className="shrink-0">
-                                    <Image src={'/PEG.png'} alt='Molds' height={80} width={80} className="object-contain h-14 w-14 lg:h-18 lg:w-24" />
+                                <Link href={'https://www.spkfab.org/'} target="_blank" rel="noopener noreferrer" className="shrink-0">
+                                    <Image src={'/SPK-Fabrication.png'} alt='Molds' height={80} width={80} className="object-contain h-14 w-14 lg:h-18 lg:w-24" />
                                 </Link>
-                                <Link href={'https://waterworksdc.vercel.app/'} target="_blank" rel="noopener noreferrer" className="shrink-0">
-                                    <Image src={'/waterworks Industries.png'} alt='Forge' height={80} width={80} className="object-contain h-14 w-14 lg:h-18 lg:w-24" />
+                                <Link href={'https://canada-foundriesj.vercel.app/'} target="_blank" rel="noopener noreferrer" className="shrink-0">
+                                    <Image src={'/CANADA FOUNDRIES.png'} alt='Forge' height={80} width={80} className="object-contain h-14 w-14 lg:h-18 lg:w-24" />
                                 </Link>
-                                <Link href={'https://precast-xchangehj-indol.vercel.app/'} target="_blank" rel="noopener noreferrer" className="shrink-0">
-                                    <Image src={'/pxg.png'} alt='Canada' height={80} width={80} className="object-contain h-14 w-14 lg:h-18 lg:w-24" />
+                                <Link href={'https://petdfgfd.vercel.app/'} target="_blank" rel="noopener noreferrer" className="shrink-0">
+                                    <Image src={'/pet.png'} alt='Canada' height={80} width={80} className="object-contain h-14 w-14 lg:h-18 lg:w-24" />
                                 </Link>
                             </div>
 

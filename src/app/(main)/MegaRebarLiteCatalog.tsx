@@ -198,18 +198,18 @@ export default function MegaRebarLiteCatalog() {
                 </p>
 
                 {/* Full Detailed Description */}
-                <p className="text-xs text-gray-300 font-light leading-relaxed mb-4">
+                <p className="text-xs text-white/90 font-light leading-relaxed mb-4">
                   {product.description}
                 </p>
 
                 {/* Key Specification Bullet Features */}
-                <div className="space-y-1.5 mb-6 border-t border-gray-200 pt-3">
-                  <span className="text-[10px] font-mono uppercase tracking-wider text-gray-400 font-bold block mb-1">
+                <div className="space-y-1.5 mb-6 border-t border-white/20 pt-3 transition-colors duration-300">
+                  <span className="text-[10px] font-mono uppercase tracking-wider text-white/80 font-bold block mb-1">
                     Engineering Highlights:
                   </span>
                   {product.keyFeatures.map((feature, idx) => (
-                    <div key={idx} className="flex items-start gap-1.5 text-xs text-gray-300">
-                      <CheckCircle2 className="w-3.5 h-3.5 text-[#cc2221] shrink-0 mt-0.5" />
+                    <div key={idx} className="flex items-start gap-1.5 text-xs text-white/90">
+                      <CheckCircle2 className="w-3.5 h-3.5 text-black group-hover:text-[#cc2221] transition-colors duration-300 shrink-0 mt-0.5" />
                       <span>{feature}</span>
                     </div>
                   ))}

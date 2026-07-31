@@ -107,12 +107,12 @@ export default function MegaMagazine() {
               MEGA <span className="text-[#cc2221]">FOUNDRIES</span>
             </div>
             <div className="h-6 w-[1px] bg-zinc-800 hidden md:block" />
-            <span className="text-[10px] font-mono tracking-widest text-zinc-500 uppercase">
+            <span className="text-[10px] font-mono tracking-widest text-zinc-400 uppercase">
               Primary Metals Spec Index
             </span>
           </div>
-          <div className="text-center md:text-right text-xs text-zinc-400 font-mono">
-            CALL: (512) 782-8880 <span className="mx-2 text-zinc-700">•</span> VISIT: WWW.benmosesltd.COM
+          <div className="text-center md:text-right text-xs text-zinc-300 font-mono">
+            CALL: (512) 782-8880 <span className="mx-2 text-zinc-600">•</span> VISIT: WWW.benmosesltd.COM
           </div>
         </div>
 
@@ -137,7 +137,7 @@ export default function MegaMagazine() {
                     className={`w-full text-left px-4 py-2.5 text-xs font-medium border-l-2 transition-all duration-200
                       ${isActive 
                         ? "bg-[#0a0a0a] text-[#cc2221] border-[#cc2221] font-bold" 
-                        : "bg-transparent text-zinc-400 border-transparent hover:bg-[#1a1a1a] hover:text-white"
+                        : "bg-transparent text-zinc-300 border-transparent hover:bg-[#1a1a1a] hover:text-white"
                       }
                     `}
                   >
@@ -162,13 +162,13 @@ export default function MegaMagazine() {
                 {currentContent.title}
               </h3>
               
-              <div className="flex flex-wrap gap-2 text-xs font-mono text-zinc-500">
+              <div className="flex flex-wrap gap-2 text-xs font-mono text-zinc-400">
                 <span className="text-[#cc2221] font-bold italic">{currentContent.author}</span>
                 <span>•</span>
                 <span>{currentContent.date}</span>
               </div>
 
-              <p className="text-zinc-400 text-sm leading-relaxed font-light">
+              <p className="text-zinc-300 text-sm leading-relaxed font-light">
                 {currentContent.excerpt}
               </p>
 
@@ -193,7 +193,7 @@ export default function MegaMagazine() {
                 <li key={index}>
                   <Link 
                     href={`/magazine/matrix/${category.toLowerCase().replace(/ /g, "-")}`}
-                    className="text-xs text-zinc-500 hover:text-[#cc2221] transition-colors duration-150 block py-0.5"
+                    className="text-xs text-zinc-400 hover:text-[#cc2221] transition-colors duration-150 block py-0.5"
                   >
                     {category}
                   </Link>
