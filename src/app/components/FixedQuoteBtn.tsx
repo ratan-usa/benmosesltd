@@ -35,7 +35,7 @@ const FixedQuoteBtn = () => {
       {/* ========================================= */}
       <div className="fixed top-30 right-0 z-[9999]">
         <Link
-          href="/quote"
+          href="#contact-us"
           className="
             flex items-center gap-2
             bg-[#cc2221] hover:bg-[#b01e1d] text-white font-bold
@@ -107,7 +107,7 @@ const FixedQuoteBtn = () => {
           onClick={scrollToTop}
           className={`
             w-12 h-12 flex items-center justify-center 
-            bg-slate-800 hover:bg-slate-900 text-white 
+            bg-slate-800 hover:bg-slate-900 text-white cursor-pointer
             rounded-full shadow-lg transition-all duration-300
             ${isVisible ? "opacity-100 scale-100" : "opacity-0 scale-0 pointer-events-none h-0 w-0 !gap-0"}
           `}

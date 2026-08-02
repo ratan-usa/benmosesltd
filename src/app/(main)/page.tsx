@@ -71,7 +71,7 @@ export default function Home() {
         <div className="bg-white">
  
             <Hero />
-            <InfiniteLogoTicker/>
+            {/* <InfiniteLogoTicker/> */}
             <Product3DShowcase />
             {/* 2. CORE PRODUCTS (High Priority) */}
             <MegaQSeries/>

@@ -153,14 +153,14 @@ const Footer = () => {
             </div>
 
             <div className="text-right mt-auto pt-8">
-                <h4 className="text-white text-xs font-semibold mb-2">James Iron Foundries Inc</h4>
-                <div className="text-sm space-y-1 text-white">
-                  <p>3171 Route 9 North</p>
-                  <p>Suite 320 Old Bridge, NJ 08857</p>
-                  <p>Phone: 416 461 0921 / 917 670 3144</p>
-                  <p>Cell: 302 394 3409</p>
-                </div>
+              <h4 className="text-white text-xs font-semibold mb-2">James Iron Foundries Inc</h4>
+              <div className="text-sm space-y-1 text-white">
+                <p>3171 Route 9 North</p>
+                <p>Suite 320 Old Bridge, NJ 08857</p>
+                <p>Phone: 416 461 0921 / 917 670 3144</p>
+                <p>Cell: 302 394 3409</p>
               </div>
+            </div>
           </div>
 
         </div>
@@ -205,8 +205,8 @@ const Footer = () => {
 
         </div>
       </div>
-      <div className="w-full px-4 sm:px-6 lg:px-10 py-2 bg-[#cc2221] border-t border-black">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-center border-b border-black pb-8">
+      <div className="w-full px-4 sm:px-6 lg:px-10 py-2 bg-[#cc2221] ">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-center   pb-8">
 
 
           {/* --- COL 2: NEWSLETTER (Centered) --- */}
@@ -216,9 +216,9 @@ const Footer = () => {
               <Input
                 type="email"
                 placeholder="Enter Email Address"
-                className="rounded-r-none border-black bg-black/50 text-white focus:border-[#cc2221] h-10 text-sm"
+                className="rounded-r-none border-white bg-white text-[#cc2221] focus:border-[#cc2221] h-10 text-sm"
               />
-              <Button className="rounded-l-none bg-[#cc2221] hover:bg-[#cc2221] text-white font-bold h-10 px-6 transition-colors">
+              <Button className="rounded-l-none border border-white bg-[#cc2221] hover:bg-[#cc2221] text-white font-bold h-10 px-6 transition-colors">
                 Submit
               </Button>
             </div>
@@ -232,17 +232,15 @@ const Footer = () => {
                 <Link
                   key={i}
                   href={'/'}
-                  className='p-2.5 border border-black rounded-full text-white hover:border-[#cc2221] hover:text-white hover:bg-[#cc2221] transition-all duration-300'
+                  className='p-2.5   rounded-full text-white hover:border-[#cc2221] hover:text-white hover:bg-[#cc2221] transition-all duration-300'
                 >
                   <Icon className='w-4 h-4' />
                 </Link>
               ))}</div>
           </div>
-
-
         </div>
       </div>
-      <div className="border-t border-black w-full px-4 sm:px-6 lg:px-10 py-6 pb-10 bg-[#cc2221]">
+      <div className="  w-full px-4 sm:px-6 lg:px-10 py-6 pb-10 bg-[#cc2221]">
         <div className="flex justify-center items-center">
           <p className="text-lg text-white font-medium">
             ©1999-2026 Copyright <strong>Benjamin Moses Industries Ltd.</strong> — All Rights Reserved.

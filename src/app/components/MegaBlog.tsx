@@ -67,7 +67,7 @@ export default function MegaBlog() {
             </span>
             <h2 className="text-5xl md:text-7xl font-black tracking-tighter uppercase leading-none">
               The Melt <br />
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-white via-zinc-100 to-zinc-700">
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-white to-[#cc2221]">
                 Logistics
               </span>
             </h2>
