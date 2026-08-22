@@ -16,7 +16,7 @@ const geistMono = Geist_Mono({
 
 // ✅ 1. Add Metadata (Title & Description)
 export const metadata: Metadata = {
-  title: "benmosesltd | B2B Manufacturing Portal",
+  title: "benmosesltd",
   description: "The complete platform for foundries, forgers, and fabricators.",
   icons:{
     icon:'/favicon.png',
